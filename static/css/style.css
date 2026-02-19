@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+}
+
+header {
+    background: #333;
+    color: white;
+    padding-top: 10px;
+    min-height: 75px;
+    border-bottom: #e8491d 3px solid;
+}
+
+header a {
+    float: left;
+    display: block;
+    color: #f2f2f2;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+header a:hover {
+    background: #ddd;
+    color: black;
+}
+
+#branding {
+    float: left;
+}
+
+#branding h1 {
+    margin: 0;
+}
+
+#branding h1 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+nav {
+    float: right;
+}
+
+nav li {
+    display: inline;
+    padding: 0 20px;
+}
+
+nav li a {
+    color: #f2f2f2;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav li a:hover {
+    color: #ddd;
+}
+
+section {
+    float: left;
+    width: 70%;
+    padding: 15px;
+}
+
+aside {
+    float: right;
+    width: 30%;
+    padding: 15px;
+    background: #e8491d;
+    color: white;
+}
+
+footer {
+    clear: both;
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    background: #333;
+    color: white;
+}
