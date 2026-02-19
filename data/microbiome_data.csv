@@ -1,0 +1,13 @@
+sample_id,bacteria_name,abundance
+S1,Bacteroides_vulgatus,0.23
+S1,Firmicutes_bifidobacterium,0.18
+S1,Eubacteriales_hydrogenoacetobacter,0.07
+S2,Bacteroides_thetaiotaomicron,0.15
+S2,Firmicutes_lactobacillus,0.34
+S2,Eubacteriales_hydrogenoacetobacter,0.09
+S3,Bacteroides_vulgatus,0.19
+S3,Firmicutes_bifidobacterium,0.25
+S3,Eubacteriales_hydrogenoacetobacter,0.12
+S4,Bacteroides_thetaiotaomicron,0.28
+S4,Firmicutes_lactobacillus,0.17
+S4,Eubacteriales_hydrogenoacetobacter,0.06
